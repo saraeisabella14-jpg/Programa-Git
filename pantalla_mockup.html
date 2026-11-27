@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel principal | Citas Inteligentes</title>
+    <link rel="stylesheet" href="css/pantalla_mockup.css">
+</head>
+<body>
+    <div class="aplicacion">
+        <aside class="barra-lateral">
+            <div class="logo">
+                <span class="logo-icono">CI</span>
+                <div>
+                    <strong>Citas Inteligentes</strong>
+                    <small>Sistema de citas EPS</small>
+                </div>
+            </div>
+            <nav aria-label="Navegación principal">
+                <a class="activo" href="#inicio">Panel principal</a>
+                <a href="#citas">Mis citas</a>
+                <a href="#solicitar">Solicitar cita</a>
+                <a href="#perfil">Mi perfil</a>
+            </nav>
+            <div class="ayuda-lateral">
+                <strong>¿Necesitas ayuda?</strong>
+                <p>Consulta con el equipo de atención al usuario.</p>
+            </div>
+        </aside>
+
+        <main class="contenido" id="inicio">
+            <header class="encabezado">
+                <div>
+                    <p class="sobrelinea">PORTAL DEL PACIENTE</p>
+                    <h1>Panel principal</h1>
+                    <p class="subtitulo">Consulta y organiza tus citas médicas.</p>
+                </div>
+                <div class="usuario">
+                    <div class="avatar">US</div>
+                    <div><strong>Usuario</strong><small>Paciente</small></div>
+                </div>
+            </header>
+
+            <section class="bienvenida">
+                <div>
+                    <p class="sobrelinea claro">CITAS INTELIGENTES</p>
+                    <h2>¡Hola! Bienvenido a tu portal</h2>
+                    <p>Gestiona tus citas médicas de forma fácil y organizada.</p>
+                    <a class="boton-blanco" href="#solicitar">Solicitar una cita</a>
+                </div>
+                <div class="simbolo-medico" aria-hidden="true">+</div>
+            </section>
+
+            <section class="resumen" aria-label="Resumen de citas">
+                <article class="tarjeta-resumen">
+                    <span class="etiqueta">Próximas citas</span>
+                    <strong>02</strong>
+                    <small>Citas programadas</small>
+                </article>
+                <article class="tarjeta-resumen">
+                    <span class="etiqueta">Solicitudes</span>
+                    <strong>01</strong>
+                    <small>En revisión</small>
+                </article>
+                <article class="tarjeta-resumen">
+                    <span class="etiqueta">Historial</span>
+                    <strong>08</strong>
+                    <small>Citas anteriores</small>
+                </article>
+            </section>
+
+            <section class="panel-citas" id="citas">
+                <div class="titulo-seccion">
+                    <div>
+                        <h2>Próximas citas</h2>
+                        <p>Revisa la información de tus próximas consultas.</p>
+                    </div>
+                    <a href="#citas">Ver todas</a>
+                </div>
+                <div class="tabla-contenedor">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Especialidad</th>
+                                <th>Profesional</th>
+                                <th>Fecha</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Medicina general</strong><small>Consulta médica</small></td>
+                                <td>Dra. Laura Gómez</td>
+                                <td>28 oct. 2026<br><small>09:00 a. m.</small></td>
+                                <td><span class="estado confirmada">Confirmada</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Odontología</strong><small>Control preventivo</small></td>
+                                <td>Dr. Andrés Ruiz</td>
+                                <td>03 nov. 2026<br><small>10:30 a. m.</small></td>
+                                <td><span class="estado pendiente">Pendiente</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="solicitud" id="solicitar">
+                <div>
+                    <h2>¿Necesitas una nueva consulta?</h2>
+                    <p>Solicita una cita y consulta la disponibilidad de atención.</p>
+                </div>
+                <a class="boton-azul" href="#solicitar">Crear solicitud</a>
+            </section>
+            <footer>© 2026 Citas Inteligentes · Prototipo académico SENA</footer>
+        </main>
+    </div>
+</body>
+</html>

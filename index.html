@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de sesión | Citas Inteligentes</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <main class="contenedor">
+        <section class="login" aria-labelledby="titulo-login">
+            <div class="marca">CI</div>
+            <p class="nombre-sistema">CITAS INTELIGENTES</p>
+            <h1 id="titulo-login">Bienvenido</h1>
+            <p class="descripcion">Ingresa tus datos para continuar</p>
+
+            <form action="#" method="post">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo"
+                       placeholder="usuario@correo.com"
+                       autocomplete="username" required>
+
+                <label for="contrasena">Contraseña</label>
+                <input type="password" id="contrasena" name="contrasena"
+                       placeholder="Ingresa tu contraseña"
+                       autocomplete="current-password" required>
+
+                <button type="submit">Iniciar sesión</button>
+            </form>
+            <p class="ayuda">¿Olvidaste tu contraseña?</p>
+        </section>
+    </main>
+</body>
+</html>

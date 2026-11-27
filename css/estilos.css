@@ -1,0 +1,113 @@
+/* Estilos de la pantalla de inicio de sesión */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #eaf2ff, #f8fbff);
+    color: #1e293b;
+}
+
+.contenedor {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 410px;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(30, 64, 175, 0.12);
+}
+
+.marca {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 10px;
+    border-radius: 16px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nombre-sistema {
+    text-align: center;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 24px;
+}
+
+h1 {
+    text-align: center;
+    color: #1e40af;
+    margin: 0 0 10px;
+}
+
+.descripcion {
+    text-align: center;
+    color: #64748b;
+    margin: 0 0 28px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #bfdbfe;
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+.ayuda {
+    text-align: center;
+    color: #2563eb;
+    font-size: 14px;
+    margin: 22px 0 0;
+}
+
+@media (max-width: 480px) {
+    .login {
+        padding: 25px 22px;
+    }
+}
